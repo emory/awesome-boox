@@ -79,6 +79,8 @@ The eink displays try to recreate familiar concepts and use electromagnetic reso
 
 dotgrid or gtfo
 
+- [HourLife 2027 Digital Planner](https://www.hourlife.com/printables/digital-planner) is a free hyperlinked 2027 planner PDF with 1,243 linked pages in a 3:4 format.
+
 ### Paid Templates and Planners
 
 
