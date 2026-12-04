@@ -63,6 +63,7 @@ Boox has documentation on [permitting Google Play Store](https://help.boox.com/h
 #### Alternative ebook (epub, mobi, pdf, az3) readers and annotators
 
 - [KOReader](https://github.com/koreader/koreader) is the heavyweight open source document reader for e-ink (PDF, DjVu, EPUB, FB2, CBZ…). It runs on Boox via its Android build, and has a big plugin ecosystem (a few Boox-relevant ones are listed under [Open source projects on GitHub](#open-source-projects-on-github))
+- [Lector](https://lector.page) ([Google Play](https://play.google.com/store/apps/details?id=app.lectorreader.audiobook) · [Boox/E-Ink setup notes](https://github.com/fromych1/lector-app/blob/main/docs/EINK_BOOX_GUIDE.md)) is an offline Android EPUB/PDF/FB2/DOCX/TXT reader with built-in on-device neural text-to-speech (Piper + Supertonic 3 across 11 languages), Paged Mode, a high-contrast Light Paper theme, OPDS (Calibre), and 59-language offline tap-to-translate (freemium, no account or cloud uploads).
 #### Stylus
 
 The eink displays try to recreate familiar concepts and use electromagnetic resonanace (EMR) technology, and it's a patented technology by Wacom, which is obviously the most well-known name in graphics tablets used by creative professionals for decades. They use EMR styluses, so the e-ink displays Boox uses also can use an EMR stylus, and Boox makes and sells a few but some fan favorites worth looking at would include:
