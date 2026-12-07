@@ -79,6 +79,8 @@ The eink displays try to recreate familiar concepts and use electromagnetic reso
 
 dotgrid or gtfo
 
+- [Fireside Folio](https://firesidefolio.com/guides/kobo-boox-pocketbook-supernote) has free planners and templates (daily and weekly planners, habit trackers, Cornell notes, dot-grid and graph paper) and write-on puzzle books as PDFs, alongside public-domain books and an OPDS catalog for KOReader and other reading apps (free account)
+
 ### Paid Templates and Planners
 
 
