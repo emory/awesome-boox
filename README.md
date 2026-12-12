@@ -36,6 +36,13 @@ There are some benefits to Neoreader though, including easy access to highlights
 
 Neoreader is Boox's built-in default ebook reader. It can also read other formats like PDF, and is able to use hyperlinked digital planners. 
 
+#### Converting PDF books to EPUB
+
+PDFs keep their printed page size, so on a 6 or 7 inch screen you end up zooming and panning. Converting the PDF to EPUB first lets Neoreader or KOReader reflow the text at any font size.
+
+- [ftak EPUB](https://epub.ftak.net/) converts PDF books, scans included (OCR), into EPUBs with whole paragraphs and a clickable table of contents, without the running heads and page numbers. Text PDFs are free up to 2,000 pages, no account; for scans the first 20 pages are free. (Disclosure: added by its maker.)
+- [Calibre](https://calibre-ebook.com/) converts PDF to EPUB offline and manages your library; with PDFs its default settings keep printed line breaks, so expect to tune them.
+
 ### Capture: Notetaking and handwriting
 
 These aren't just ereaders, they're digital notebooks. Or, they can be if you wish. The built-in Notebook app is quite good for creating notebooks of all kinds, and it's easy to create a notebook and make every page follow a template as stationary like (my favorite) dot-grid backgrounds that will apply to every new page you create in a notebook.
