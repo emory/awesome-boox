@@ -137,6 +137,7 @@ Things people have built for (or that work especially well on) a Boox. Star coun
 
 - [derainbowify.koplugin](https://github.com/Euphoriyy/derainbowify.koplugin) reduces the rainbow artifacts on Kaleido 3 color e-ink screens
 - [palmasleepscreen.koplugin](https://github.com/naraxian/palmasleepscreen.koplugin) shows the current book cover as the Boox Palma sleep screen
+- [portolan.koplugin](https://github.com/wesleysmyth/portolan.koplugin) draws the books you read in a year as islands on an old sea chart, from KOReader's own reading statistics. Black and white, no network needed
 
 ### Templates, planners, and fonts
 
