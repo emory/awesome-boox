@@ -79,6 +79,8 @@ The eink displays try to recreate familiar concepts and use electromagnetic reso
 
 dotgrid or gtfo
 
+- [markable.page 2027 planner](https://markable.page/free-planner?device=boox-go-10-3&utm_source=github) is a free hyperlinked planner PDF sized for the Note Air, Note Air C, Go 10.3 and Note Max (the site also sells other planners)
+
 ### Paid Templates and Planners
 
 
